@@ -10,7 +10,7 @@ const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
 const MUTED = "oklch(0.55 0.01 50)";
 
-const SITE_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-site-Y9djCp8yH8o2hup2T9TGn4.webp";
+const SITE_IMG = "/images/site.jpg";
 
 const services = [
   {

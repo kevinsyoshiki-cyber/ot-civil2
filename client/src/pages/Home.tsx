@@ -11,9 +11,8 @@ const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
 const MUTED = "oklch(0.55 0.01 50)";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-hero-cropped_aad2c0db.jpg";
-const PLANS_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-plans-WwXoJA3XqcFzMu88zPk9HS.webp";
-const ADU_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-strengths-home.jpg";
+const HERO_IMG = "/images/hero.jpg";
+const PLANS_IMG = "/images/plans.jpg";
 
 const services = [
   { num: "01", title: "ADU Civil Plans & Engineering", desc: "Civil plans for ADU permits — grading, drainage, and utility connections.", anchor: "adu" },
@@ -213,7 +212,7 @@ export default function Home() {
 
             {/* Image */}
             <div>
-              <img src="/__manus__/adu.jpg" style={{ width: "100%", height: "auto" }} />
+              <img src="/images/adu-project.jpg" alt="ADU project by OT Civil Engineering" loading="lazy" style={{ width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>
