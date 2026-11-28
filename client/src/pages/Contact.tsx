@@ -11,12 +11,18 @@ const BODY = "oklch(0.38 0.01 50)";
 const MUTED = "oklch(0.55 0.01 50)";
 
 const projectTypes = [
-  { value: "adu", label: "ADU Civil Engineering" },
-  { value: "grading", label: "Grading & Drainage" },
-  { value: "utility", label: "Utility Plans" },
-  { value: "sb9", label: "SB9 Lot Split" },
-  { value: "other", label: "Other" },
+  { value: "Grading & Drainage", label: "Grading & Drainage" },
+  { value: "Utilities & PG&E Upgrade", label: "Utilities & PG&E Upgrade" },
+  { value: "SB9 Lot Split", label: "SB9 Lot Split" },
+  { value: "Erosion Control & Stormwater", label: "Erosion Control & Stormwater" },
+  { value: "ADU / JADU", label: "ADU / JADU" },
+  { value: "New Home or Addition", label: "New Home or Addition" },
+  { value: "Plan Check Corrections", label: "Plan Check Corrections" },
+  { value: "Feasibility / Drainage Problem", label: "Feasibility / Drainage Problem" },
+  { value: "Other / Not sure", label: "Other / Not sure" },
 ];
+
+const timelines = ["ASAP / rush", "Within 2 weeks", "Within 1 month", "Just planning"];
 
 const trustPoints = [
   { icon: Clock, text: "Quick response within 1 business day" },
@@ -27,7 +33,7 @@ const trustPoints = [
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
    const [error, setError] = useState(false);
-  const [form, setForm] = useState({ name: "", email: "", phone: "", projectType: "", message: "" });
+  const [form, setForm] = useState({ name: "", email: "", phone: "", projectType: "", city: "", timeline: "", message: "" });
 const [loading, setLoading] = useState(false);
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -50,7 +56,11 @@ const handleSubmit = async (e: React.FormEvent) => {
         email: form.email,
         phone: form.phone,
         projectType: form.projectType,
+        city: form.city,
+        timeline: form.timeline,
         message: form.message,
+        _subject: `New quote request: ${form.projectType || "Project"}${form.city ? ` in ${form.city}` : ""}`,
+        _template: "table",
       }),
     });
 
@@ -61,6 +71,8 @@ const handleSubmit = async (e: React.FormEvent) => {
         email: "",
         phone: "",
         projectType: "",
+        city: "",
+        timeline: "",
         message: "",
       });
 
@@ -209,6 +221,40 @@ const handleSubmit = async (e: React.FormEvent) => {
                 </div>
               </div>
 
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-wide mb-2" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
+                    Property City
+                  </label>
+                  <input
+                    type="text"
+                    name="city"
+                    value={form.city}
+                    onChange={handleChange}
+                    placeholder="e.g. San Jose"
+                    className="w-full px-4 py-3 rounded-sm border focus:outline-none focus:ring-1"
+                    style={{ ...fieldStyle, outlineColor: TERRA }}
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-wide mb-2" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
+                    Timeline
+                  </label>
+                  <select
+                    name="timeline"
+                    value={form.timeline}
+                    onChange={handleChange}
+                    className="w-full px-4 py-3 rounded-sm border focus:outline-none focus:ring-1"
+                    style={{ ...fieldStyle, outlineColor: TERRA }}
+                  >
+                    <option value="">Select a timeline</option>
+                    {timelines.map((t) => (
+                      <option key={t} value={t}>{t}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wide mb-2" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
                   Message *
@@ -219,10 +265,13 @@ const handleSubmit = async (e: React.FormEvent) => {
                   rows={5}
                   value={form.message}
                   onChange={handleChange}
-                  placeholder="Describe your project — location, scope, and any questions you have."
+                  placeholder="What did the city or PG&E ask for? Include the address, scope, and any questions."
                   className="w-full px-4 py-3 rounded-sm border focus:outline-none focus:ring-1 resize-none"
                   style={{ ...fieldStyle, outlineColor: TERRA }}
                 />
+                <p className="text-xs mt-2" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
+                  Have a city comment letter, survey, or architect plans? Reply to our email with them attached.
+                </p>
               </div>
 
               <button

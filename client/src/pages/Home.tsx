@@ -53,15 +53,15 @@ export default function Home() {
         {/* Text content */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-10 flex flex-col justify-center" style={{ minHeight: "92vh" }}>
           <div className="max-w-xl">
-            <p className="eyebrow mb-6" style={{ color: "oklch(0.78 0.1 40)" }}>Bay Area Civil Engineering</p>
+            <p className="eyebrow mb-6" style={{ color: "oklch(0.78 0.1 40)" }}>Licensed PE · QSD/QSP Certified</p>
             <h1
               className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-white leading-tight mb-6"
               style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em" }}
             >
-              Civil Engineering for the Bay Area
+              Permit-Ready Civil Plans for Bay Area Homes
             </h1>
             <p className="text-lg text-white/75 mb-10 leading-relaxed" style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 300 }}>
-              Permit-ready grading, drainage, and utility plans for ADUs and residential projects.
+              Grading, drainage, utilities, PG&E upgrades, and stormwater plans. Fast turnaround, anywhere in the Bay Area.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
