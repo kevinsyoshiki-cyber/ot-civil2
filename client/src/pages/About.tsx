@@ -52,13 +52,13 @@ export default function About() {
       {/* ── ABOUT CONTENT ── */}
       <section className="py-16 lg:py-24">
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-stretch">
             {/* Image */}
-            <div className="relative">
+            <div className="relative lg:h-full">
               <img
                 src={ENGINEER_IMG}
                 alt="Civil engineer reviewing plans at drafting table"
-                className="w-full h-80 lg:h-[460px] object-cover rounded-sm"
+                className="w-full h-80 lg:h-full lg:min-h-[460px] object-cover rounded-sm"
               />
               <div
                 className="absolute -bottom-5 -right-4 lg:-right-6 px-6 py-5 rounded-sm shadow-lg"
@@ -70,7 +70,7 @@ export default function About() {
             </div>
 
             {/* Text */}
-            <div className="pt-4 lg:pt-6">
+            <div className="flex flex-col justify-center">
               <p className="eyebrow mb-4">About Us</p>
               <h2
                 className="text-2xl lg:text-3xl font-semibold mb-6 leading-snug"
