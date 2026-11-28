@@ -78,10 +78,10 @@ export default function About() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed mb-8" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
                 <p>
-                  OT Civil Engineering is a Bay Area-based civil engineering practice focused on small residential and development projects.
+                  OT Civil Engineering is a Bay Area practice led by a licensed Professional Engineer with over 10 years of municipal and private-sector experience. Having worked on the public side, we know what reviewers look for, and we design plans to get through the first time.
                 </p>
                 <p>
-                  Led by a licensed Professional Engineer with over 10 years of experience in both municipal and private sectors, OT Civil brings a practical and efficient approach to project delivery.
+                  We handle grading and drainage, PG&E service upgrades, SB9 lot splits, stormwater compliance, and ADUs, along with corrections when a city sends plans back.
                 </p>
               </div>
 
