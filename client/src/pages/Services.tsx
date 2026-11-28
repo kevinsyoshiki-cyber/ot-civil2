@@ -16,111 +16,66 @@ const services = [
   {
     id: "grading",
     num: "01",
-    title: "Grading & Drainage Plans",
-    desc: "Your city asked for a grading and drainage plan. I prepare a stamped plan that shows where water goes, how the site is shaped, and how it meets local code, so plan check can sign off.",
-    items: [
-      "Grading plans with spot elevations, slopes, and cut/fill quantities",
-      "Roof downspout, area drain, and site drainage routing",
-      "Swales, catch basins, dissipators, and sump pump systems",
-      "Hillside lots, pools, retaining walls, and basement conversions",
-      "Grading permit packages: plan, engineer's cost estimate, statement of responsible charge",
-      "Grading inspections and permit sign-off",
-    ],
-    recent: "Hillside home drainage in Burlingame (approved on first resubmittal), pool grading in Oakland, basement-to-JADU conversion in Belmont, foundation repair drainage in Mountain View.",
+    title: "Grading & Drainage",
+    desc: "Stamped plans that show where water goes, so your permit clears plan check.",
+    items: ["Grading plans and cut/fill", "Downspout and site drainage routing", "Hillsides, pools, retaining walls", "Grading permits and inspections"],
+    recent: ["Burlingame", "Oakland", "Belmont", "Mountain View"],
   },
   {
     id: "utility",
     num: "02",
-    title: "Utility Plans & PG&E Service Upgrades",
-    desc: "PG&E needs civil exhibits before it will approve a new or upgraded electrical service. I prepare them, answer PG&E's review comments, and coordinate the water, sewer, and storm connections your project needs.",
-    items: [
-      "PG&E service upgrade exhibits (200A to 400A and up)",
-      "Underground conduit routing, trenching details, and termination cabinet placement",
-      "PG&E Greenbook clearances and revisions from PG&E review",
-      "Sewer lateral, water service, and storm drain connections",
-      "Coordination with water districts and city engineering",
-    ],
-    recent: "400A service upgrade in San Francisco, panel upgrade in San Francisco, new home utility coordination in Vallejo.",
+    title: "Utilities & PG&E Upgrades",
+    desc: "The civil exhibits PG&E requires to approve a new or upgraded service.",
+    items: ["PG&E service upgrade exhibits", "Conduit routing and clearances", "Responses to PG&E review", "Sewer, water, and storm connections"],
+    recent: ["San Francisco", "Vallejo"],
   },
   {
     id: "sb9",
     num: "03",
     title: "SB9 Lot Splits",
-    desc: "Splitting a lot under SB9 means each new parcel needs its own grading, drainage, and utilities. I prepare the civil plans and answer the city's comments so your split gets approved.",
-    items: [
-      "Preliminary grading and drainage plans for each parcel",
-      "Utility layout and separate service connections",
-      "Bioretention and stormwater facility placement",
-      "Cut/fill and spot elevation updates for city resubmittals",
-      "Coordination with your architect and surveyor",
-    ],
-    recent: "SB9 lot split in Los Altos.",
+    desc: "Grading, drainage, and utility plans for each new parcel.",
+    items: ["Preliminary grading and drainage", "Separate utility services", "Stormwater facility placement", "City resubmittals"],
+    recent: ["Los Altos"],
   },
   {
     id: "stormwater",
     num: "04",
-    title: "Erosion Control & Stormwater Plans",
-    desc: "Most Bay Area cities require stormwater treatment and erosion control on new and remodeled homes. I'm a certified QSD/QSP and prepare the plans and calculations cities ask for.",
-    items: [
-      "Erosion and sediment control plans",
-      "Stormwater control plans (SWCP) and C.3 compliance",
-      "C.3.i small project determinations and DMA exhibits",
-      "Pervious pavers, bioretention, and vegetated swale design",
-      "Hydrology studies and Rational Method peak flow calculations",
-    ],
-    recent: "C.3.i compliance and DMA exhibit in Burlingame, stormwater control plan in Vallejo, hydrology study in Fremont showing no detention needed.",
+    title: "Erosion Control & Stormwater",
+    desc: "Plans and calculations from a certified QSD/QSP.",
+    items: ["Erosion and sediment control plans", "Stormwater control plans and C.3", "Pervious pavers and bioretention", "Hydrology and peak flow studies"],
+    recent: ["Burlingame", "Vallejo", "Fremont"],
   },
   {
     id: "adu",
     num: "05",
-    title: "ADU & JADU Civil Plans",
-    desc: "Civil plans for detached ADUs, garage conversions, and JADUs: grading, drainage, utilities, and stormwater in one permit-ready set.",
-    items: [
-      "Site grading and drainage for the new unit",
-      "Sewer, water, and storm connections",
-      "Erosion control and stormwater compliance",
-      "Coordination with your architect and the city",
-    ],
-    recent: "Basement-to-JADU conversion in Belmont, completed as a rush job.",
+    title: "ADU & JADU Civil",
+    desc: "One permit-ready civil set for detached ADUs, conversions, and JADUs.",
+    items: ["Grading and drainage", "Utility connections", "Stormwater compliance", "Architect and city coordination"],
+    recent: ["Belmont"],
   },
   {
     id: "new-homes",
     num: "06",
     title: "New Homes & Additions",
-    desc: "A complete civil plan set for a new single-family home or a major addition, from grading through utilities.",
-    items: [
-      "Full civil plan set: grading, drainage, utilities, erosion control",
-      "Stormwater control plan and DMA exhibit",
-      "City standard details and general notes",
-      "Infill lots and hillside sites",
-    ],
-    recent: "New single-family home in Vallejo, infill home on a large lot in Fremont, event venue in Los Banos.",
+    desc: "A full civil plan set, from grading through utilities.",
+    items: ["Grading, drainage, utilities", "Erosion control", "Stormwater control plan", "Infill and hillside lots"],
+    recent: ["Vallejo", "Fremont", "Los Banos"],
   },
   {
     id: "plan-check",
     num: "07",
     title: "Plan Check Corrections",
-    desc: "Got a comment letter from the city on drainage, grading, or stormwater? I review the comments, revise the plans, and write the response letter.",
-    items: [
-      "Review of city and county plan check comments",
-      "Revised plans and calculations",
-      "Written comment-by-comment responses",
-      "Calls with the plan checker when needed",
-    ],
-    recent: "Resolved 15 drainage comments in Burlingame, approved on first resubmittal.",
+    desc: "City sent comments back? I revise the plans and write the response.",
+    items: ["Comment review", "Revised plans and calcs", "Response letter", "Calls with the plan checker"],
+    recent: ["Burlingame: 15 comments, approved first resubmittal"],
   },
   {
     id: "feasibility",
     num: "08",
-    title: "Site Feasibility & Drainage Problems",
-    desc: "Before you buy or design, or when water is already causing trouble, I visit the site and tell you what it will take.",
-    items: [
-      "Hillside and creek-adjacent site feasibility",
-      "Creek setback and buffer review",
-      "Ponding, flooding, and sump pump assessments",
-      "Recommendations you can take to a contractor",
-    ],
-    recent: "Site drainage and sump pump assessment in Oakland.",
+    title: "Feasibility & Drainage Problems",
+    desc: "Site visit and a straight answer on what it will take.",
+    items: ["Hillside and creek-adjacent lots", "Creek setback review", "Ponding and sump pump issues", "Recommendations for your contractor"],
+    recent: ["Oakland"],
   },
 ];
 
@@ -142,9 +97,21 @@ export default function Services() {
               Civil Engineering Services
             </h1>
             <p className="text-base leading-relaxed lg:pb-2" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-              Stamped, permit-ready civil plans for Bay Area homes: grading, drainage, PG&E upgrades, lot splits, stormwater, and ADUs. Rush turnaround available.
+              Stamped, permit-ready civil plans for Bay Area homes. Rush turnaround available.
             </p>
           </div>
+          <nav className="flex flex-wrap gap-2 mt-10" aria-label="Jump to a service">
+            {services.map((svc) => (
+              <a
+                key={svc.id}
+                href={`#${svc.id}`}
+                className="px-3.5 py-1.5 text-sm rounded-full border transition-opacity hover:opacity-70"
+                style={{ borderColor: "oklch(0.88 0.01 40)", color: CHARCOAL, fontFamily: "'DM Sans', sans-serif" }}
+              >
+                {svc.title}
+              </a>
+            ))}
+          </nav>
         </div>
       </section>
 
@@ -153,7 +120,7 @@ export default function Services() {
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="divide-y" style={{ borderColor: "oklch(0.92 0.005 60)" }}>
             {services.map((svc) => (
-              <div key={svc.id} id={svc.id} className="py-12 lg:py-16" style={{ scrollMarginTop: "80px" }}>
+              <div key={svc.id} id={svc.id} className="py-8 lg:py-10" style={{ scrollMarginTop: "80px" }}>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
                   {/* Number */}
                   <div className="lg:col-span-1">
@@ -173,7 +140,7 @@ export default function Services() {
                     >
                       {svc.title}
                     </h2>
-                    <p className="text-base leading-relaxed mb-6" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
+                    <p className="text-base leading-relaxed mb-4" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
                       {svc.desc}
                     </p>
                     <Link
@@ -201,11 +168,9 @@ export default function Services() {
                         </li>
                       ))}
                     </ul>
-                    {svc.recent && (
-                      <p className="text-sm mt-6 pt-5" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif", borderTop: "1px solid oklch(0.92 0.005 60)" }}>
-                        <span className="font-semibold" style={{ color: CHARCOAL }}>Recent work: </span>{svc.recent}
-                      </p>
-                    )}
+                    <p className="text-xs mt-5" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
+                      <span className="font-semibold tracking-widest uppercase" style={{ color: CHARCOAL }}>Recent:</span>{" "}{svc.recent.join(" · ")}
+                    </p>
                   </div>
                 </div>
               </div>
