@@ -10,40 +10,76 @@ const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
 const MUTED = "oklch(0.55 0.01 50)";
 
-const SITE_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-site-Y9djCp8yH8o2hup2T9TGn4.webp";
+const SITE_IMG = "/images/site.jpg";
 
 const services = [
   {
-    id: "adu",
-    num: "01",
-    title: "ADU Civil Plans & Engineering",
-    desc: "We provide civil engineering plans to support ADU permit applications, including grading, drainage, and utility connections.",
-    items: ["Site grading plans", "Drainage design", "Utility connections (water, sewer, storm)", "Coordination with city requirements"],
-  },
-  {
     id: "grading",
-    num: "02",
+    num: "01",
     title: "Grading & Drainage",
-    desc: "Grading and drainage plans designed to manage site runoff and meet local requirements.",
-    items: ["Spot elevations", "Drainage flow direction", "Stormwater management", "Erosion control considerations"],
+    desc: "Your city asked for a grading and drainage plan. I prepare a stamped plan that shows how the site is shaped and where the water goes, so it clears plan check.",
+    items: ["Grading plans with spot elevations and cut/fill", "Downspout, area drain, and site drainage routing", "Swales, catch basins, and sump pump systems", "Hillside lots, pools, and basement conversions", "Grading permit packages and inspections"],
+    recent: ["Hillside home, Burlingame", "Pool, Oakland", "JADU, Belmont", "Foundation repair, Mountain View"],
   },
   {
     id: "utility",
-    num: "03",
-    title: "Utility Plans",
-    desc: "Design of utility connections for residential and development projects.",
-    items: ["Sewer lateral design", "Water service connections", "Storm drain systems", "Coordination with agencies"],
+    num: "02",
+    title: "Utilities & PG&E Upgrades",
+    desc: "PG&E won't approve a new or upgraded service without civil exhibits. I prepare them, handle PG&E's review comments, and coordinate your other utility connections.",
+    items: ["PG&E service upgrade exhibits (200A to 400A+)", "Conduit routing and termination cabinet placement", "Greenbook clearances and PG&E revisions", "Sewer lateral, water, and storm connections"],
+    recent: ["400A upgrade, San Francisco", "Panel upgrade, San Francisco", "New home, Vallejo"],
   },
   {
     id: "sb9",
-    num: "04",
+    num: "03",
     title: "SB9 Lot Splits",
-    desc: "Civil engineering support for small subdivisions and lot splits under California SB9.",
-    items: ["Site layout support", "Utility coordination", "Basic civil design for approvals"],
+    desc: "Each new parcel needs its own grading, drainage, and utilities. I prepare the civil plans and answer the city's comments until the split is approved.",
+    items: ["Preliminary grading and drainage for each parcel", "Separate utility service layout", "Bioretention and stormwater placement", "Coordination with your architect and surveyor"],
+    recent: ["Lot split, Los Altos"],
+  },
+  {
+    id: "stormwater",
+    num: "04",
+    title: "Erosion Control & Stormwater",
+    desc: "Most Bay Area cities require stormwater treatment and erosion control on new and remodeled homes. I'm a certified QSD/QSP and prepare the plans and calculations they ask for.",
+    items: ["Erosion and sediment control plans", "Stormwater control plans and C.3 / C.3.i compliance", "Pervious pavers, bioretention, and swales", "Hydrology studies and peak flow calculations"],
+    recent: ["C.3 compliance, Burlingame", "Stormwater plan, Vallejo", "Hydrology study, Fremont"],
+  },
+  {
+    id: "adu",
+    num: "05",
+    title: "ADU & JADU Civil",
+    desc: "Civil plans for detached ADUs, garage conversions, and JADUs: grading, drainage, utilities, and stormwater in one permit-ready set.",
+    items: ["Site grading and drainage for the new unit", "Sewer, water, and storm connections", "Erosion control and stormwater compliance", "Coordination with your architect and the city"],
+    recent: ["Basement JADU (rush), Belmont"],
+  },
+  {
+    id: "new-homes",
+    num: "06",
+    title: "New Homes & Additions",
+    desc: "A complete civil plan set for a new single-family home or major addition, from grading through utilities.",
+    items: ["Grading, drainage, and utility plans", "Erosion control and stormwater control plan", "City standard details and notes", "Infill and hillside lots"],
+    recent: ["New home, Vallejo", "Infill home, Fremont", "Event venue, Los Banos"],
+  },
+  {
+    id: "plan-check",
+    num: "07",
+    title: "Plan Check Corrections",
+    desc: "Got a comment letter back on drainage, grading, or stormwater? I revise the plans and write the response so you can resubmit.",
+    items: ["Review of city or county comments", "Revised plans and calculations", "Comment-by-comment response letter", "Calls with the plan checker when needed"],
+    recent: ["15 drainage comments resolved, Burlingame (approved on first resubmittal)"],
+  },
+  {
+    id: "feasibility",
+    num: "08",
+    title: "Feasibility & Drainage Problems",
+    desc: "Before you buy or design, or when water is already causing trouble, I visit the site and tell you what it will take.",
+    items: ["Hillside and creek-adjacent lots", "Creek setback and buffer review", "Ponding, flooding, and sump pump issues", "Recommendations you can hand to a contractor"],
+    recent: ["Drainage and sump pump assessment, Oakland"],
   },
 ];
 
-const clients = ["Homeowners", "Architects & Designers", "Contractors", "Small Developers"];
+const clients = ["Homeowners", "Architects & Designers", "Contractors & Builders", "Electricians", "Landscape Architects", "Small Developers"];
 
 export default function Services() {
   return (
@@ -61,9 +97,21 @@ export default function Services() {
               Civil Engineering Services
             </h1>
             <p className="text-base leading-relaxed lg:pb-2" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-              Permit-ready plans for ADUs, grading, drainage, utilities, and lot splits in the Bay Area.
+              Stamped, permit-ready civil plans for Bay Area homes. Rush turnaround available.
             </p>
           </div>
+          <nav className="flex flex-wrap gap-2 mt-10" aria-label="Jump to a service">
+            {services.map((svc) => (
+              <a
+                key={svc.id}
+                href={`#${svc.id}`}
+                className="px-3.5 py-1.5 text-sm rounded-full border transition-opacity hover:opacity-70"
+                style={{ borderColor: "oklch(0.88 0.01 40)", color: CHARCOAL, fontFamily: "'DM Sans', sans-serif" }}
+              >
+                {svc.title}
+              </a>
+            ))}
+          </nav>
         </div>
       </section>
 
@@ -72,7 +120,7 @@ export default function Services() {
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="divide-y" style={{ borderColor: "oklch(0.92 0.005 60)" }}>
             {services.map((svc) => (
-              <div key={svc.id} id={svc.id} className="py-12 lg:py-16" style={{ scrollMarginTop: "80px" }}>
+              <div key={svc.id} id={svc.id} className="py-10 lg:py-12" style={{ scrollMarginTop: "80px" }}>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
                   {/* Number */}
                   <div className="lg:col-span-1">
@@ -92,7 +140,7 @@ export default function Services() {
                     >
                       {svc.title}
                     </h2>
-                    <p className="text-base leading-relaxed mb-6" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
+                    <p className="text-base leading-relaxed mb-4" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
                       {svc.desc}
                     </p>
                     <Link
@@ -120,6 +168,9 @@ export default function Services() {
                         </li>
                       ))}
                     </ul>
+                    <p className="text-xs mt-5" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
+                      <span className="font-semibold tracking-widest uppercase" style={{ color: CHARCOAL }}>Recent:</span>{" "}{svc.recent.join(" · ")}
+                    </p>
                   </div>
                 </div>
               </div>

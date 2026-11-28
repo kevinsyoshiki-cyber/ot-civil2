@@ -11,15 +11,16 @@ const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
 const MUTED = "oklch(0.55 0.01 50)";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-hero-cropped_aad2c0db.jpg";
-const PLANS_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-plans-WwXoJA3XqcFzMu88zPk9HS.webp";
-const ADU_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663470081773/jDbSv5mR6LAKncvi4hBttC/v2-strengths-home.jpg";
+const HERO_IMG = "/images/hero.jpg";
+const PLANS_IMG = "/images/plans.jpg";
 
 const services = [
-  { num: "01", title: "ADU Civil Plans & Engineering", desc: "Civil plans for ADU permits — grading, drainage, and utility connections.", anchor: "adu" },
-  { num: "02", title: "Grading & Drainage", desc: "Site grading plans, drainage flow, and stormwater management.", anchor: "grading" },
-  { num: "03", title: "Utility Plans", desc: "Water, sewer, and storm drain connections coordinated with local agencies.", anchor: "utility" },
-  { num: "04", title: "SB9 Lot Splits", desc: "Civil support for small subdivision and lot split projects.", anchor: "sb9" },
+  { num: "01", title: "Grading & Drainage Plans", desc: "Stamped plans that show where water goes and get your permit through plan check.", anchor: "grading" },
+  { num: "02", title: "Utility Plans & PG&E Upgrades", desc: "PG&E service upgrade exhibits, conduit routing, and sewer, water, and storm connections.", anchor: "utility" },
+  { num: "03", title: "SB9 Lot Splits", desc: "Grading, drainage, and utility plans for each new parcel.", anchor: "sb9" },
+  { num: "04", title: "Erosion Control & Stormwater", desc: "Erosion control, stormwater control plans, and C.3 compliance from a certified QSD/QSP.", anchor: "stormwater" },
+  { num: "05", title: "ADU & JADU Civil Plans", desc: "Grading, drainage, and utilities for detached ADUs, conversions, and JADUs.", anchor: "adu" },
+  { num: "06", title: "Plan Check Corrections", desc: "Revised plans and response letters when the city sends comments back.", anchor: "plan-check" },
 ];
 
 const strengths = [
@@ -213,7 +214,7 @@ export default function Home() {
 
             {/* Image */}
             <div>
-              <img src="/__manus__/adu.jpg" style={{ width: "100%", height: "auto" }} />
+              <img src="/images/adu-project.jpg" alt="ADU project by OT Civil Engineering" loading="lazy" style={{ width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>
