@@ -206,7 +206,7 @@ export default function Services() {
             <div>
               <img
                 src={SITE_IMG}
-                alt="Freshly graded residential lot with survey stakes"
+                alt="Storm drain pipe and corrugated metal riser being installed in a trench"
                 className="w-full h-72 lg:h-96 object-cover rounded-sm"
               />
             </div>

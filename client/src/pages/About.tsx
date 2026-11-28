@@ -9,7 +9,7 @@ const TERRA = "oklch(0.55 0.13 40)";
 const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
 
-const ENGINEER_IMG = "/images/about.jpg";
+const ENGINEER_IMG = "/images/riprap-outlet.jpg";
 
 const experience = [
   "Public works infrastructure projects",
@@ -57,7 +57,7 @@ export default function About() {
             <div className="relative">
               <img
                 src={ENGINEER_IMG}
-                alt="Civil engineer reviewing plans at drafting table"
+                alt="Graded slope with rock riprap at a storm drain outlet"
                 className="w-full h-80 lg:h-[460px] object-cover rounded-sm"
               />
               <div

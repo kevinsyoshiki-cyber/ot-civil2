@@ -214,7 +214,7 @@ export default function Home() {
 
             {/* Image */}
             <div>
-              <img src="/images/adu-project.jpg" alt="ADU project by OT Civil Engineering" loading="lazy" style={{ width: "100%", height: "auto" }} />
+              <img src="/images/excavator-trench.jpg" alt="Mini excavator and utility trench on a residential site" loading="lazy" style={{ width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>
