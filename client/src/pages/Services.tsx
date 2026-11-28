@@ -14,36 +14,117 @@ const SITE_IMG = "/images/site.jpg";
 
 const services = [
   {
-    id: "adu",
-    num: "01",
-    title: "ADU Civil Plans & Engineering",
-    desc: "We provide civil engineering plans to support ADU permit applications, including grading, drainage, and utility connections.",
-    items: ["Site grading plans", "Drainage design", "Utility connections (water, sewer, storm)", "Coordination with city requirements"],
-  },
-  {
     id: "grading",
-    num: "02",
-    title: "Grading & Drainage",
-    desc: "Grading and drainage plans designed to manage site runoff and meet local requirements.",
-    items: ["Spot elevations", "Drainage flow direction", "Stormwater management", "Erosion control considerations"],
+    num: "01",
+    title: "Grading & Drainage Plans",
+    desc: "Your city asked for a grading and drainage plan. I prepare a stamped plan that shows where water goes, how the site is shaped, and how it meets local code, so plan check can sign off.",
+    items: [
+      "Grading plans with spot elevations, slopes, and cut/fill quantities",
+      "Roof downspout, area drain, and site drainage routing",
+      "Swales, catch basins, dissipators, and sump pump systems",
+      "Hillside lots, pools, retaining walls, and basement conversions",
+      "Grading permit packages: plan, engineer's cost estimate, statement of responsible charge",
+      "Grading inspections and permit sign-off",
+    ],
+    recent: "Hillside home drainage in Burlingame (approved on first resubmittal), pool grading in Oakland, basement-to-JADU conversion in Belmont, foundation repair drainage in Mountain View.",
   },
   {
     id: "utility",
-    num: "03",
-    title: "Utility Plans",
-    desc: "Design of utility connections for residential and development projects.",
-    items: ["Sewer lateral design", "Water service connections", "Storm drain systems", "Coordination with agencies"],
+    num: "02",
+    title: "Utility Plans & PG&E Service Upgrades",
+    desc: "PG&E needs civil exhibits before it will approve a new or upgraded electrical service. I prepare them, answer PG&E's review comments, and coordinate the water, sewer, and storm connections your project needs.",
+    items: [
+      "PG&E service upgrade exhibits (200A to 400A and up)",
+      "Underground conduit routing, trenching details, and termination cabinet placement",
+      "PG&E Greenbook clearances and revisions from PG&E review",
+      "Sewer lateral, water service, and storm drain connections",
+      "Coordination with water districts and city engineering",
+    ],
+    recent: "400A service upgrade in San Francisco, panel upgrade in San Francisco, new home utility coordination in Vallejo.",
   },
   {
     id: "sb9",
-    num: "04",
+    num: "03",
     title: "SB9 Lot Splits",
-    desc: "Civil engineering support for small subdivisions and lot splits under California SB9.",
-    items: ["Site layout support", "Utility coordination", "Basic civil design for approvals"],
+    desc: "Splitting a lot under SB9 means each new parcel needs its own grading, drainage, and utilities. I prepare the civil plans and answer the city's comments so your split gets approved.",
+    items: [
+      "Preliminary grading and drainage plans for each parcel",
+      "Utility layout and separate service connections",
+      "Bioretention and stormwater facility placement",
+      "Cut/fill and spot elevation updates for city resubmittals",
+      "Coordination with your architect and surveyor",
+    ],
+    recent: "SB9 lot split in Los Altos.",
+  },
+  {
+    id: "stormwater",
+    num: "04",
+    title: "Erosion Control & Stormwater Plans",
+    desc: "Most Bay Area cities require stormwater treatment and erosion control on new and remodeled homes. I'm a certified QSD/QSP and prepare the plans and calculations cities ask for.",
+    items: [
+      "Erosion and sediment control plans",
+      "Stormwater control plans (SWCP) and C.3 compliance",
+      "C.3.i small project determinations and DMA exhibits",
+      "Pervious pavers, bioretention, and vegetated swale design",
+      "Hydrology studies and Rational Method peak flow calculations",
+    ],
+    recent: "C.3.i compliance and DMA exhibit in Burlingame, stormwater control plan in Vallejo, hydrology study in Fremont showing no detention needed.",
+  },
+  {
+    id: "adu",
+    num: "05",
+    title: "ADU & JADU Civil Plans",
+    desc: "Civil plans for detached ADUs, garage conversions, and JADUs: grading, drainage, utilities, and stormwater in one permit-ready set.",
+    items: [
+      "Site grading and drainage for the new unit",
+      "Sewer, water, and storm connections",
+      "Erosion control and stormwater compliance",
+      "Coordination with your architect and the city",
+    ],
+    recent: "Basement-to-JADU conversion in Belmont, completed as a rush job.",
+  },
+  {
+    id: "new-homes",
+    num: "06",
+    title: "New Homes & Additions",
+    desc: "A complete civil plan set for a new single-family home or a major addition, from grading through utilities.",
+    items: [
+      "Full civil plan set: grading, drainage, utilities, erosion control",
+      "Stormwater control plan and DMA exhibit",
+      "City standard details and general notes",
+      "Infill lots and hillside sites",
+    ],
+    recent: "New single-family home in Vallejo, infill home on a large lot in Fremont, event venue in Los Banos.",
+  },
+  {
+    id: "plan-check",
+    num: "07",
+    title: "Plan Check Corrections",
+    desc: "Got a comment letter from the city on drainage, grading, or stormwater? I review the comments, revise the plans, and write the response letter.",
+    items: [
+      "Review of city and county plan check comments",
+      "Revised plans and calculations",
+      "Written comment-by-comment responses",
+      "Calls with the plan checker when needed",
+    ],
+    recent: "Resolved 15 drainage comments in Burlingame, approved on first resubmittal.",
+  },
+  {
+    id: "feasibility",
+    num: "08",
+    title: "Site Feasibility & Drainage Problems",
+    desc: "Before you buy or design, or when water is already causing trouble, I visit the site and tell you what it will take.",
+    items: [
+      "Hillside and creek-adjacent site feasibility",
+      "Creek setback and buffer review",
+      "Ponding, flooding, and sump pump assessments",
+      "Recommendations you can take to a contractor",
+    ],
+    recent: "Site drainage and sump pump assessment in Oakland.",
   },
 ];
 
-const clients = ["Homeowners", "Architects & Designers", "Contractors", "Small Developers"];
+const clients = ["Homeowners", "Architects & Designers", "Contractors & Builders", "Electricians", "Landscape Architects", "Small Developers"];
 
 export default function Services() {
   return (
@@ -61,7 +142,7 @@ export default function Services() {
               Civil Engineering Services
             </h1>
             <p className="text-base leading-relaxed lg:pb-2" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-              Permit-ready plans for ADUs, grading, drainage, utilities, and lot splits in the Bay Area.
+              Stamped, permit-ready civil plans for Bay Area homes: grading, drainage, PG&E upgrades, lot splits, stormwater, and ADUs. Rush turnaround available.
             </p>
           </div>
         </div>
@@ -120,6 +201,11 @@ export default function Services() {
                         </li>
                       ))}
                     </ul>
+                    {svc.recent && (
+                      <p className="text-sm mt-6 pt-5" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif", borderTop: "1px solid oklch(0.92 0.005 60)" }}>
+                        <span className="font-semibold" style={{ color: CHARCOAL }}>Recent work: </span>{svc.recent}
+                      </p>
+                    )}
                   </div>
                 </div>
               </div>
