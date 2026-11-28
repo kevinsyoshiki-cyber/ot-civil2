@@ -40,7 +40,7 @@ export default function Home() {
         <div className="absolute inset-0 overflow-hidden">
           <img
             src={HERO_IMG}
-            alt="Bay Area residential development under construction at golden hour"
+            alt="New hillside home under construction in Burlingame, site graded for drainage"
             className="w-full h-full object-cover"
             style={{ objectPosition: "center 40%" }}
           />

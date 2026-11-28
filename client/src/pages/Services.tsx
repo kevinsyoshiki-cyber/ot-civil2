@@ -206,7 +206,7 @@ export default function Services() {
             <div>
               <img
                 src={SITE_IMG}
-                alt="Freshly graded residential lot with survey stakes"
+                alt="Erosion control fiber rolls and silt fence on a Burlingame hillside site"
                 className="w-full h-72 lg:h-96 object-cover rounded-sm"
               />
             </div>
