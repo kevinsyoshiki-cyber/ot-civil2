@@ -214,7 +214,7 @@ export default function Home() {
 
             {/* Image */}
             <div>
-              <img src="/images/excavator-trench.jpg" alt="Mini excavator and utility trench on a residential site" loading="lazy" style={{ width: "100%", height: "auto" }} />
+              <img src="/images/riprap-outlet.jpg" alt="Graded slope with rock riprap at a storm drain outlet" loading="lazy" style={{ width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>

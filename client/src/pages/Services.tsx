@@ -206,7 +206,7 @@ export default function Services() {
             <div>
               <img
                 src={SITE_IMG}
-                alt="Storm drain pipe and corrugated metal riser being installed in a trench"
+                alt="Mini excavator and utility trench on a residential site"
                 className="w-full h-72 lg:h-96 object-cover rounded-sm"
               />
             </div>
