@@ -15,14 +15,16 @@ const experience = [
   "Public works infrastructure projects",
   "Development plan review and permitting",
   "Storm drainage and site design",
+  "Stormwater and C.3 compliance (QSD/QSP certified)",
+  "Utility and PG&E coordination",
   "Construction support and coordination",
 ];
 
 const values = [
-  { title: "Permit-Ready Plans", desc: "Clear, buildable documents that meet city requirements." },
-  { title: "Fast Turnaround", desc: "Efficient delivery without sacrificing quality." },
-  { title: "Responsive Communication", desc: "You'll always know where your project stands." },
-  { title: "Bay Area Expertise", desc: "Deep knowledge of local agencies and permitting processes." },
+  { title: "Built for Plan Check", desc: "Plans designed around what city reviewers actually check, to cut down on resubmittals." },
+  { title: "Rush Available", desc: "Need it fast? Expedited turnaround is available on most projects." },
+  { title: "One Point of Contact", desc: "You work directly with the engineer who stamps your plans." },
+  { title: "Anywhere in the Bay Area", desc: "Experience with agencies from San Francisco to the Peninsula, South Bay, and East Bay." },
 ];
 
 export default function About() {
@@ -101,20 +103,15 @@ export default function About() {
         </div>
       </section>
 
-      {/* ── PULL QUOTE ── */}
+      {/* ── CTA ── */}
       <section className="py-16 lg:py-20" style={{ backgroundColor: "oklch(0.97 0.008 60)" }}>
         <div className="max-w-4xl mx-auto px-6 lg:px-10 text-center">
-          <div
-            className="w-12 h-0.5 mx-auto mb-8"
-            style={{ backgroundColor: TERRA }}
-          />
-          <blockquote
-            className="text-2xl lg:text-3xl font-semibold italic leading-relaxed mb-8"
+          <h2
+            className="text-2xl lg:text-3xl font-semibold leading-relaxed mb-8"
             style={{ fontFamily: "'Playfair Display', serif", color: CHARCOAL }}
           >
-            "We focus on delivering clear, buildable, and permit-ready plans with fast turnaround and responsive communication."
-          </blockquote>
-          <div className="w-12 h-0.5 mx-auto mb-8" style={{ backgroundColor: TERRA }} />
+            Have a project in mind?
+          </h2>
           <Link
             href="/contact#form"
             className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-medium rounded-sm transition-opacity hover:opacity-85"
