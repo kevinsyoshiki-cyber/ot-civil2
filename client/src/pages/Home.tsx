@@ -30,14 +30,28 @@ const strengths = [
   "Fast turnaround and clear communication",
 ];
 
-// Placeholders: replace each with a real Google review (client's words, first name, project, city)
-// before this section goes live.
+// Real Google reviews, quoted exactly as written.
 const reviews = [
-  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
-  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
-  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
+  {
+    quote: "Had to upgrade my electrical panel to 200 amps and needed civil plans and an elevation plan to submit to PG&E. Kevin was super helpful throughout the process and made everything quick and straightforward. He was responsive, professional, and reasonably priced. The plans were put together quickly, and the approval process went smoothly. Definitely recommend Kevin and OT Civil Engineering to anyone needing engineering plans!",
+    name: "Michael N.",
+    project: "PG&E service upgrade",
+    city: "San Francisco",
+  },
+  {
+    quote: "I hired OT Civil Engineering for an ADU project and was very happy with the experience. Kevin was responsive, knowledgeable, and easy to work with. He answered all my questions and delivered quality plans on time. Highly recommend.",
+    name: "Bojana T.",
+    project: "ADU",
+    city: "San Jose",
+  },
+  {
+    quote: "Helped with plans for my new build construction. Patient and knowledgeable dude, would recommend",
+    name: "Ryan K.",
+    project: "New home",
+    city: "Los Altos",
+  },
 ];
-const GOOGLE_REVIEWS_URL = "#"; // replace with your Google Business Profile review link
+const GOOGLE_REVIEWS_URL = "https://g.page/r/CYY_4OiD2rrFEAE/review";
 const realReviews = reviews.filter((r) => !r.quote.startsWith("["));
 
 export default function Home() {
@@ -245,8 +259,8 @@ export default function Home() {
               </h2>
             </div>
             <div className="flex flex-wrap gap-5 text-sm font-medium" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-              <a href={GOOGLE_REVIEWS_URL} className="inline-flex items-center gap-1.5 hover:opacity-70" style={{ color: TERRA }}>
-                Read reviews on Google <ArrowRight size={14} />
+              <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:opacity-70" style={{ color: TERRA }}>
+                See all reviews on Google <ArrowRight size={14} />
               </a>
               <Link href="/projects" className="inline-flex items-center gap-1.5 hover:opacity-70" style={{ color: TERRA }}>
                 See our projects <ArrowRight size={14} />
