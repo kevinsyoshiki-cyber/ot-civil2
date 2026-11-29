@@ -48,7 +48,7 @@ const reviews = [
     quote: "Helped with plans for my new build construction. Patient and knowledgeable dude, would recommend",
     name: "Ryan K.",
     project: "New home",
-    city: "Los Altos",
+    city: "Sunnyvale",
   },
 ];
 const GOOGLE_REVIEWS_URL = "https://g.page/r/CYY_4OiD2rrFEAE/review";
