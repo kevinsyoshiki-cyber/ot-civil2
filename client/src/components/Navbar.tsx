@@ -11,6 +11,8 @@ const CHARCOAL = "oklch(0.18 0.01 50)";
 
 const navLinks = [
   { label: "Services", href: "/services" },
+  { label: "Projects", href: "/projects" },
+  { label: "FAQ", href: "/faq" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

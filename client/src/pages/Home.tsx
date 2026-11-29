@@ -30,6 +30,15 @@ const strengths = [
   "Fast turnaround and clear communication",
 ];
 
+// Placeholders: replace each with a real Google review (client's words, first name, project, city)
+// before this section goes live.
+const reviews = [
+  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
+  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
+  { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
+];
+const GOOGLE_REVIEWS_URL = "#"; // replace with your Google Business Profile review link
+
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
@@ -216,6 +225,45 @@ export default function Home() {
             <div>
               <img src="/images/riprap-outlet.jpg" alt="Graded slope with rock riprap at a storm drain outlet" loading="lazy" style={{ width: "100%", height: "auto" }} />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── REVIEWS ── */}
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.97 0.008 60)" }}>
+        <div className="max-w-6xl mx-auto px-6 lg:px-10">
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
+            <div>
+              <p className="eyebrow mb-4">Client Reviews</p>
+              <h2
+                className="text-3xl lg:text-4xl font-semibold leading-snug"
+                style={{ fontFamily: "'Playfair Display', serif", color: CHARCOAL, letterSpacing: "-0.02em" }}
+              >
+                What clients say
+              </h2>
+            </div>
+            <div className="flex flex-wrap gap-5 text-sm font-medium" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+              <a href={GOOGLE_REVIEWS_URL} className="inline-flex items-center gap-1.5 hover:opacity-70" style={{ color: TERRA }}>
+                Read reviews on Google <ArrowRight size={14} />
+              </a>
+              <Link href="/projects" className="inline-flex items-center gap-1.5 hover:opacity-70" style={{ color: TERRA }}>
+                See our projects <ArrowRight size={14} />
+              </Link>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {reviews.map((r, i) => (
+              <figure key={i} className="p-8 bg-white rounded-sm flex flex-col" style={{ border: "1px solid oklch(0.9 0.005 60)" }}>
+                <div className="mb-4 tracking-widest" style={{ color: TERRA }} aria-label="5 out of 5 stars">★★★★★</div>
+                <blockquote className="text-base leading-relaxed mb-6 flex-1" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
+                  "{r.quote}"
+                </blockquote>
+                <figcaption className="text-sm" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                  <span className="font-semibold" style={{ color: CHARCOAL }}>{r.name}</span>
+                  <span style={{ color: MUTED }}> · {r.project}, {r.city}</span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

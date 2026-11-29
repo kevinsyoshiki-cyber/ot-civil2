@@ -14,6 +14,8 @@ import Home from "./pages/Home";
 import Services from "./pages/Services";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Projects from "./pages/Projects";
+import FAQ from "./pages/FAQ";
 import ScrollToHash from "@/components/scrolltohash";
 function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -32,6 +34,8 @@ function Router() {
       <Switch>
         <Route path="/" component={() => <Layout><Home /></Layout>} />
         <Route path="/services" component={() => <Layout><Services /></Layout>} />
+        <Route path="/projects" component={() => <Layout><Projects /></Layout>} />
+        <Route path="/faq" component={() => <Layout><FAQ /></Layout>} />
         <Route path="/about" component={() => <Layout><About /></Layout>} />
         <Route path="/contact" component={() => <Layout><Contact /></Layout>} />
         <Route path="/404" component={NotFound} />

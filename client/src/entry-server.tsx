@@ -9,3 +9,5 @@ export function render(url: string) {
     </Router>
   );
 }
+
+export { faqs } from "./pages/FAQ";

@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "dist");
-const { render } = await import(pathToFileURL(path.join(root, "dist-ssr", "entry-server.js")).href);
+const { render, faqs } = await import(pathToFileURL(path.join(root, "dist-ssr", "entry-server.js")).href);
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
 
 const SITE = "https://otcivileng.com";
@@ -17,6 +17,14 @@ const routes = {
   "/services": {
     title: "Services | Grading, Drainage, PG&E Upgrades, SB9, Stormwater | OT Civil Engineering",
     description: "Grading and drainage plans, PG&E service upgrade exhibits, SB9 lot splits, erosion control and stormwater plans, ADU civil plans, and plan check corrections across the Bay Area.",
+  },
+  "/projects": {
+    title: "Projects | Grading, Drainage, Stormwater & PG&E Work | OT Civil Engineering",
+    description: "Recent Bay Area civil engineering projects: hillside drainage in Burlingame, a new home in Vallejo, a hydrology study in Fremont, and PG&E service upgrades in San Francisco.",
+  },
+  "/faq": {
+    title: "FAQ | Grading Plans, Surveys, Stormwater & PG&E Upgrades | OT Civil Engineering",
+    description: "Answers to common questions about grading and drainage plans, surveys, timelines, cost, C.3 stormwater requirements, PG&E service upgrades, and SB9 lot splits.",
   },
   "/about": {
     title: "About | OT Civil Engineering",
@@ -70,6 +78,7 @@ for (const [route, meta] of Object.entries(routes)) {
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:type" content="website" />`,
     route === "/" ? `<script type="application/ld+json">${JSON.stringify(business)}</script>` : "",
+    route === "/faq" ? `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) })}</script>` : "",
   ].join("\n    ");
   const html = template
     .replace(/<title>[\s\S]*?<\/title>\s*/, "")
