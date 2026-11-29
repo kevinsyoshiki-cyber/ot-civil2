@@ -38,6 +38,7 @@ const reviews = [
   { quote: "[Paste the client's Google review here]", name: "[First name]", project: "[Project type]", city: "[City]" },
 ];
 const GOOGLE_REVIEWS_URL = "#"; // replace with your Google Business Profile review link
+const realReviews = reviews.filter((r) => !r.quote.startsWith("["));
 
 export default function Home() {
   return (
@@ -229,7 +230,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── REVIEWS ── */}
+      {/* ── REVIEWS (hidden until real reviews are filled in) ── */}
+      {realReviews.length > 0 && (
       <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.97 0.008 60)" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
@@ -252,7 +254,7 @@ export default function Home() {
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {reviews.map((r, i) => (
+            {realReviews.map((r, i) => (
               <figure key={i} className="p-8 bg-white rounded-sm flex flex-col" style={{ border: "1px solid oklch(0.9 0.005 60)" }}>
                 <div className="mb-4 tracking-widest" style={{ color: TERRA }} aria-label="5 out of 5 stars">★★★★★</div>
                 <blockquote className="text-base leading-relaxed mb-6 flex-1" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
@@ -267,6 +269,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      )}
 
       {/* ── CTA STRIP ── */}
       <section

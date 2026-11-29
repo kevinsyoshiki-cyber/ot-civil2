@@ -20,7 +20,7 @@ const routes = {
   },
   "/projects": {
     title: "Projects | Grading, Drainage, Stormwater & PG&E Work | OT Civil Engineering",
-    description: "Recent Bay Area civil engineering projects: hillside drainage in Burlingame, a new home in Vallejo, a hydrology study in Fremont, and PG&E service upgrades in San Francisco.",
+    description: "Recent Bay Area civil engineering projects: hillside drainage in Burlingame, an SB9 lot split in Los Altos, a side yard flooding fix in Oakland, and PG&E service upgrades in San Francisco.",
   },
   "/faq": {
     title: "FAQ | Grading Plans, Surveys, Stormwater & PG&E Upgrades | OT Civil Engineering",
