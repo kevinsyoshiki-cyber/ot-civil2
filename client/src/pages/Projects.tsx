@@ -57,7 +57,7 @@ const projects = [
     id: "san-francisco",
     title: "PG&E Service Upgrades",
     city: "San Francisco",
-    tags: ["Utilities & PG&E"],
+    tags: ["Utilities & Service Upgrades"],
     problem: "Multiple homeowners needed civil exhibits before PG&E would approve their service upgrades.",
     work: [
       "Civil and elevation exhibits",

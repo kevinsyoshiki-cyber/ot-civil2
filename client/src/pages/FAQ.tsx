@@ -11,8 +11,8 @@ const BODY = "oklch(0.38 0.01 50)";
 
 export const faqs = [
   {
-    q: "Why does my city want a grading and drainage plan?",
-    a: "Most Bay Area cities require one when a project changes how water moves across a lot: a new home, an ADU, an addition, retaining walls, or significant new paving. The plan shows that runoff is directed away from buildings and neighbors and meets local code. It's usually required before the building permit is issued.",
+    q: "Why does my city or county want a grading and drainage plan?",
+    a: "Most Bay Area cities and counties require one when a project changes how water moves across a lot: a new home, an ADU, an addition, retaining walls, or significant new paving. The plan shows that runoff is directed away from buildings and neighbors and meets local code. It's usually required before the building permit is issued.",
   },
   {
     q: "Do I need a survey first?",
@@ -24,22 +24,22 @@ export const faqs = [
   },
   {
     q: "How much does it cost?",
-    a: "It depends on the scope: lot size, slope, what the city is asking for, and whether stormwater calculations are needed. We provide a fixed-fee quote after reviewing your project, and the initial consultation is free.",
+    a: "It depends on the scope: lot size, slope, what the city or county is asking for, and whether stormwater calculations are needed. We provide a fixed-fee quote after reviewing your project, and the initial consultation is free.",
   },
   {
     q: "Do I need a stormwater control plan?",
-    a: "Under the Bay Area's regional stormwater permit (often called C.3), projects that create or replace roughly 2,500 square feet or more of impervious surface typically need stormwater measures, such as directing roof runoff to landscaping, pervious pavers, or bioretention. Requirements vary by city and project size. We determine what applies and prepare the plan and calculations.",
+    a: "Under the Bay Area's regional stormwater permit (often called C.3), projects that create or replace roughly 2,500 square feet or more of impervious surface typically need stormwater measures, such as directing roof runoff to landscaping, pervious pavers, or bioretention. Requirements vary by city, county, and project size. We determine what applies and prepare the plan and calculations.",
   },
   {
-    q: "What does PG&E need for a service upgrade?",
-    a: "For many service upgrades, especially when the service is moved or goes underground, PG&E requires civil exhibits showing the conduit route, equipment locations, and clearances that meet its Greenbook standards. We prepare the exhibits and handle revisions from PG&E's review.",
+    q: "What do PG&E and other utility companies need for a service upgrade?",
+    a: "For many service upgrades, especially when the service is moved or goes underground, utility companies like PG&E require civil exhibits showing the conduit route, equipment locations, and clearances that meet their standards, such as PG&E's Greenbook. We prepare the exhibits and handle revisions from the utility's review.",
   },
   {
     q: "What civil work does an SB9 lot split need?",
-    a: "Each new parcel generally needs its own drainage, utility connections, and grading that works with the parcel next to it. Cities typically ask for preliminary grading and drainage plans and a utility layout as part of the application. We prepare those and respond to city comments.",
+    a: "Each new parcel generally needs its own drainage, utility connections, and grading that works with the parcel next to it. Cities and counties typically ask for preliminary grading and drainage plans and a utility layout as part of the application. We prepare those and respond to city or county comments.",
   },
   {
-    q: "The city sent my plans back with comments. Can you help?",
+    q: "The city or county sent my plans back with comments. Can you help?",
     a: "Yes. Send us the comment letter and your current plans. We'll review the comments, revise the drawings and calculations, and write a comment-by-comment response for resubmittal.",
   },
   {

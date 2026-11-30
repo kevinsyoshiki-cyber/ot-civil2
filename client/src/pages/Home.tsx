@@ -16,11 +16,11 @@ const PLANS_IMG = "/images/plans.jpg";
 
 const services = [
   { num: "01", title: "Grading & Drainage Plans", desc: "Stamped plans that show where water goes and get your permit through plan check.", anchor: "grading" },
-  { num: "02", title: "Utility Plans & PG&E Upgrades", desc: "PG&E service upgrade exhibits, conduit routing, and sewer, water, and storm connections.", anchor: "utility" },
+  { num: "02", title: "Utility Plans & Service Upgrades", desc: "Service upgrade exhibits, utility connections, and coordination with utility companies and districts.", anchor: "utility" },
   { num: "03", title: "SB9 Lot Splits", desc: "Grading, drainage, and utility plans for each new parcel.", anchor: "sb9" },
   { num: "04", title: "Erosion Control & Stormwater", desc: "Erosion control, stormwater control plans, and C.3 compliance from a certified QSD/QSP.", anchor: "stormwater" },
   { num: "05", title: "ADU & JADU Civil Plans", desc: "Grading, drainage, and utilities for detached ADUs, conversions, and JADUs.", anchor: "adu" },
-  { num: "06", title: "Plan Check Corrections", desc: "Revised plans and response letters when the city sends comments back.", anchor: "plan-check" },
+  { num: "06", title: "Plan Check Corrections", desc: "Revised plans and response letters when the city or county sends comments back.", anchor: "plan-check" },
 ];
 
 const strengths = [
@@ -55,10 +55,10 @@ const GOOGLE_REVIEWS_URL = "https://g.page/r/CYY_4OiD2rrFEAE/review";
 const realReviews = reviews.filter((r) => !r.quote.startsWith("["));
 
 const steps = [
-  { num: "01", title: "Send your project", desc: "Share the city's comment letter, your survey, or architect plans. The initial review is free." },
+  { num: "01", title: "Send your project", desc: "Share the city or county comment letter, your survey, or architect plans. The initial review is free." },
   { num: "02", title: "Get a fixed-fee quote", desc: "Scope, fee, and schedule in writing, usually within 2 business days." },
   { num: "03", title: "Receive stamped plans", desc: "Plans and calculations stamped by a licensed PE, typically in 1 to 3 weeks. Rush available." },
-  { num: "04", title: "Through approval", desc: "We answer city and PG&E comments until your plans are approved." },
+  { num: "04", title: "Through approval", desc: "We answer city, county, and utility company comments until your plans are approved." },
 ];
 
 export default function Home() {
@@ -92,7 +92,7 @@ export default function Home() {
               Permit-Ready Civil Plans for Bay Area Homes
             </h1>
             <p className="text-lg text-white/75 mb-10 leading-relaxed" style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 300 }}>
-              Grading, drainage, utilities, PG&E upgrades, and stormwater plans. Fast turnaround, anywhere in the Bay Area.
+              Grading, drainage, utility, and stormwater plans. Fast turnaround, anywhere in the Bay Area.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
@@ -148,7 +148,7 @@ export default function Home() {
                 OT Civil Engineering is a Bay Area practice led by a licensed Professional Engineer with over 10 years of municipal and private-sector experience. Having worked on the public side, we know what reviewers look for, and we design plans to get through the first time.
               </p>
               <p className="text-base leading-relaxed mb-8" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-                We handle grading and drainage, PG&E service upgrades, SB9 lot splits, stormwater compliance, and ADUs, along with corrections when a city sends plans back.
+                We handle grading and drainage, utility service upgrades, SB9 lot splits, stormwater compliance, and ADUs, along with corrections when a city or county sends plans back.
               </p>
               <Link
                 href="/about"

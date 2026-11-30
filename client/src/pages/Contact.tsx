@@ -12,7 +12,7 @@ const MUTED = "oklch(0.55 0.01 50)";
 
 const projectTypes = [
   { value: "Grading & Drainage", label: "Grading & Drainage" },
-  { value: "Utilities & PG&E Upgrade", label: "Utilities & PG&E Upgrade" },
+  { value: "Utilities & Service Upgrade", label: "Utilities & Service Upgrade" },
   { value: "SB9 Lot Split", label: "SB9 Lot Split" },
   { value: "Erosion Control & Stormwater", label: "Erosion Control & Stormwater" },
   { value: "ADU / JADU", label: "ADU / JADU" },
@@ -265,12 +265,12 @@ const handleSubmit = async (e: React.FormEvent) => {
                   rows={5}
                   value={form.message}
                   onChange={handleChange}
-                  placeholder="What did the city or PG&E ask for? Include the address, scope, and any questions."
+                  placeholder="What did the city, county, or utility company ask for? Include the address, scope, and any questions."
                   className="w-full px-4 py-3 rounded-sm border focus:outline-none focus:ring-1 resize-none"
                   style={{ ...fieldStyle, outlineColor: TERRA }}
                 />
                 <p className="text-xs mt-2" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
-                  Have a city comment letter, survey, or architect plans? Reply to our email with them attached.
+                  Have a city or county comment letter, survey, or architect plans? Reply to our email with them attached.
                 </p>
               </div>
 
