@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       {/* ── INTRO SPLIT — image left, text right ── */}
-      <section className="py-20 lg:py-28">
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F9F4F0" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Image */}
@@ -163,7 +163,7 @@ export default function Home() {
       </section>
 
       {/* ── SERVICES — numbered grid ── */}
-      <section className="py-20 lg:py-28" style={{ backgroundColor: "oklch(0.97 0.008 60)" }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F2E5DC" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between mb-14 gap-4">
             <div>
@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.935 0.016 75)" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E9EEE7" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-4">How It Works</p>
           <h2
@@ -236,7 +236,7 @@ export default function Home() {
       </section>
 
       {/* ── WHY US — image right, text left ── */}
-      <section className="py-20 lg:py-28">
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F3EBDD" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Text */}
@@ -275,7 +275,7 @@ export default function Home() {
 
       {/* ── REVIEWS (hidden until real reviews are filled in) ── */}
       {realReviews.length > 0 && (
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.97 0.008 60)" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E7EEF0" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
             <div>
