@@ -15,62 +15,51 @@ const projects = [
     id: "burlingame",
     title: "Hillside Home Drainage",
     city: "Burlingame",
-    tags: ["Grading & Drainage", "Stormwater", "Plan Check Corrections"],
-    problem:
-      "A new hillside home was stuck in plan check with 15 drainage comments from the city. The owner needed a drainage engineer of record to resolve them and get the permit moving.",
+    tags: ["Grading & Drainage", "Stormwater", "Plan Check"],
+    problem: "A new hillside home was stuck in plan check with 15 drainage comments.",
     work: [
       "Took over as drainage engineer of record",
-      "Prepared the C.3.i stormwater compliance determination and drainage area exhibit",
-      "Designed pervious pavers with an underdrain system",
-      "Ran peak flow and volume control calculations",
-      "Responded to all 15 comments in writing",
+      "C.3.i stormwater compliance and pervious paver design",
+      "Revised calculations and answered all 15 comments",
     ],
-    result: "Approved on the first resubmittal. Construction is nearing completion with no drainage issues.",
+    result: "Approved on the first resubmittal. Construction nearing completion.",
   },
   {
     id: "los-altos",
-    title: "SB9 Lot Split Grading & Drainage",
+    title: "SB9 Lot Split",
     city: "Los Altos",
-    tags: ["SB9 Lot Splits", "Grading & Drainage", "Utilities"],
-    problem:
-      "The city required approved grading and drainage plans before the parcel map could record. One new parcel's rear yard sat lower than its own frontage and drained across the other parcel, with no way to reach the street by gravity.",
+    tags: ["SB9 Lot Splits", "Grading & Drainage"],
+    problem: "One new parcel's rear yard sat below its frontage and drained onto the other parcel.",
     work: [
-      "Coordinated a pumped drainage approach with the city's Engineering Division before design",
-      "Grading and drainage plan covering both parcels, with tree protection per the arborist report",
-      "Rear-yard collection, sump, and pump discharging to the parcel's own frontage",
-      "Separate sewer and water services for each parcel",
-      "Rational Method drainage calculations and C.3.i stormwater measures",
+      "Grading and drainage plan for both parcels",
+      "Pumped drainage to the parcel's own frontage",
+      "Separate utilities for each parcel",
     ],
-    result: "Kept each parcel's runoff on its own lot without a drainage easement. Plans submitted to the city.",
+    result: "No drainage easement needed. Submitted to the city.",
   },
   {
     id: "oakland",
-    title: "Side Yard Flooding Assessment",
+    title: "Side Yard Flooding",
     city: "Oakland",
-    tags: ["Feasibility & Drainage Problems", "Stormwater"],
-    problem:
-      "Stormwater was ponding in a side yard against the neighbor's fence during a remodel. The low point sat below the street with no surface outlet, and the area next to the basement left little room for a fix.",
+    tags: ["Drainage Problems", "Stormwater"],
+    problem: "Water ponded against a side yard fence with no way to drain to the street by gravity.",
     work: [
-      "Site visit and review of the approved remodel plans and city topography",
-      "Evaluated six options: gravity drain, dry well, on-site dispersion, easement, wall, and pumped system",
-      "Recommended a sump with battery-backup pump, high-water alarm, and force main to the street",
-      "Preliminary pump and pipe sizing for the city's 10-year design storm",
-      "Met with city staff to review the approach before permit design",
+      "Site assessment and six drainage options compared",
+      "Sump with battery-backup pump and alarm",
+      "Approach reviewed with city staff before design",
     ],
-    result: "City staff confirmed the pumped system and street discharge. Permit calculations prepared for installation.",
+    result: "City confirmed the pumped system. Permit calculations prepared.",
   },
   {
     id: "san-francisco",
     title: "PG&E Service Upgrades",
     city: "San Francisco",
     tags: ["Utilities & PG&E", "Two projects"],
-    problem:
-      "Two homeowners needed electrical service upgrades, including a 400A service. PG&E would not approve either without civil exhibits.",
+    problem: "Two homeowners needed civil exhibits before PG&E would approve their service upgrades.",
     work: [
-      "Civil and elevation exhibits for PG&E",
-      "Underground conduit routing and termination cabinet placement",
-      "PG&E Greenbook clearance checks",
-      "Revisions in response to PG&E review comments",
+      "Civil and elevation exhibits",
+      "Conduit routing and Greenbook clearances",
+      "Revisions from PG&E review",
     ],
     result: "Both approved by PG&E and completed.",
   },
@@ -91,7 +80,7 @@ export default function Projects() {
               Projects
             </h1>
             <p className="text-base leading-relaxed lg:pb-2" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-              A few recent jobs: what the client needed, what we did, and how it turned out.
+              Recent jobs: the problem, what we did, and the result.
             </p>
           </div>
         </div>
