@@ -17,12 +17,15 @@ import Contact from "./pages/Contact";
 import Projects from "./pages/Projects";
 import FAQ from "./pages/FAQ";
 import ScrollToHash from "@/components/scrolltohash";
+import MobileCallBar from "./components/MobileCallBar";
 function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />
+      <div className="md:hidden h-20" aria-hidden="true" />
+      <MobileCallBar />
     </div>
   );
 }
