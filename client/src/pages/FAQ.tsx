@@ -31,8 +31,8 @@ export const faqs = [
     a: "Under the Bay Area's regional stormwater permit (often called C.3), projects that create or replace roughly 2,500 square feet or more of impervious surface typically need stormwater measures, such as directing roof runoff to landscaping, pervious pavers, or bioretention. Requirements vary by city, county, and project size. We determine what applies and prepare the plan and calculations.",
   },
   {
-    q: "What do PG&E and other utility companies need for a service upgrade?",
-    a: "For many service upgrades, especially when the service is moved or goes underground, utility companies like PG&E require civil exhibits showing the conduit route, equipment locations, and clearances that meet their standards, such as PG&E's Greenbook. We prepare the exhibits and handle revisions from the utility's review.",
+    q: "What does PG&E need for a service upgrade?",
+    a: "For many service upgrades, especially when the service is moved or goes underground, PG&E requires civil exhibits showing the conduit route, equipment locations, and clearances that meet its Greenbook standards. We prepare the exhibits and handle revisions from PG&E's review.",
   },
   {
     q: "What civil work does an SB9 lot split need?",

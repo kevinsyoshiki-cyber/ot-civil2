@@ -12,7 +12,7 @@ const MUTED = "oklch(0.55 0.01 50)";
 
 const projectTypes = [
   { value: "Grading & Drainage", label: "Grading & Drainage" },
-  { value: "Utilities & Service Upgrade", label: "Utilities & Service Upgrade" },
+  { value: "Utilities & PG&E Upgrade", label: "Utilities & PG&E Upgrade" },
   { value: "SB9 Lot Split", label: "SB9 Lot Split" },
   { value: "Erosion Control & Stormwater", label: "Erosion Control & Stormwater" },
   { value: "ADU / JADU", label: "ADU / JADU" },
@@ -265,7 +265,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                   rows={5}
                   value={form.message}
                   onChange={handleChange}
-                  placeholder="What did the city, county, or utility company ask for? Include the address, scope, and any questions."
+                  placeholder="What did the city, county, or PG&E ask for? Include the address, scope, and any questions."
                   className="w-full px-4 py-3 rounded-sm border focus:outline-none focus:ring-1 resize-none"
                   style={{ ...fieldStyle, outlineColor: TERRA }}
                 />

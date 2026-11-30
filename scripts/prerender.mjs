@@ -12,19 +12,19 @@ const SITE = "https://otcivileng.com";
 const routes = {
   "/": {
     title: "OT Civil Engineering | Grading, Drainage & Utility Plans in the Bay Area",
-    description: "Permit-ready grading, drainage, utility, SB9 lot split, and stormwater plans for Bay Area homes. Licensed PE, QSD/QSP certified, fast turnaround.",
+    description: "Permit-ready grading, drainage, utility, PG&E upgrade, SB9 lot split, and stormwater plans for Bay Area homes. Licensed PE, QSD/QSP certified, fast turnaround.",
   },
   "/services": {
-    title: "Services | Grading, Drainage, Utilities, SB9, Stormwater | OT Civil Engineering",
-    description: "Grading and drainage plans, utility service upgrade exhibits, SB9 lot splits, erosion control and stormwater plans, ADU civil plans, and plan check corrections across the Bay Area.",
+    title: "Services | Grading, Drainage, PG&E Upgrades, SB9, Stormwater | OT Civil Engineering",
+    description: "Grading and drainage plans, PG&E service upgrade exhibits, SB9 lot splits, erosion control and stormwater plans, ADU civil plans, and plan check corrections across the Bay Area.",
   },
   "/projects": {
     title: "Projects | Grading, Drainage, Stormwater & PG&E Work | OT Civil Engineering",
     description: "Recent Bay Area civil engineering projects: hillside drainage in Burlingame, an SB9 lot split in Los Altos, a side yard flooding fix in Oakland, and PG&E service upgrades in San Francisco.",
   },
   "/faq": {
-    title: "FAQ | Grading Plans, Surveys, Stormwater & Utility Upgrades | OT Civil Engineering",
-    description: "Answers to common questions about grading and drainage plans, surveys, timelines, cost, C.3 stormwater requirements, utility service upgrades, and SB9 lot splits.",
+    title: "FAQ | Grading Plans, Surveys, Stormwater & PG&E Upgrades | OT Civil Engineering",
+    description: "Answers to common questions about grading and drainage plans, surveys, timelines, cost, C.3 stormwater requirements, PG&E service upgrades, and SB9 lot splits.",
   },
   "/about": {
     title: "About | OT Civil Engineering",
@@ -54,7 +54,7 @@ const business = {
   areaServed: { "@type": "Place", name: "San Francisco Bay Area" },
   knowsAbout: [
     "Grading and drainage plans",
-    "Utility service upgrade exhibits",
+    "PG&E service upgrade exhibits",
     "SB9 lot splits",
     "Erosion control plans",
     "Stormwater control plans",

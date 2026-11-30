@@ -16,7 +16,7 @@ const experience = [
   "Development plan review and permitting",
   "Storm drainage and site design",
   "Stormwater and C.3 compliance (QSD/QSP certified)",
-  "Coordination with utility companies and districts",
+  "Utility and PG&E coordination",
   "Construction support and coordination",
 ];
 
@@ -83,7 +83,7 @@ export default function About() {
                   OT Civil Engineering is a Bay Area practice led by a licensed Professional Engineer with over 10 years of municipal and private-sector experience. Having worked on the public side, we know what reviewers look for, and we design plans to get through the first time.
                 </p>
                 <p>
-                  We handle grading and drainage, utility service upgrades, SB9 lot splits, stormwater compliance, and ADUs, along with corrections when a city or county sends plans back.
+                  We handle grading and drainage, PG&E service upgrades, SB9 lot splits, stormwater compliance, and ADUs, along with corrections when a city or county sends plans back.
                 </p>
               </div>
 

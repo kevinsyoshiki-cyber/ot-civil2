@@ -24,9 +24,9 @@ const services = [
   {
     id: "utility",
     num: "02",
-    title: "Utilities & Service Upgrades",
-    desc: "Utility companies and districts won't approve a new or upgraded service without civil plans. I prepare them, handle their review comments, and coordinate the connections your project needs.",
-    items: ["Electrical service upgrade exhibits (200A to 400A+)", "Conduit routing and termination cabinet placement", "Utility clearance checks and revisions", "Sewer lateral, water, and storm connections", "Coordination with utility companies and districts"],
+    title: "Utilities & PG&E Upgrades",
+    desc: "PG&E won't approve a new or upgraded service without civil exhibits. I prepare them, handle PG&E's review comments, and coordinate your other utility connections.",
+    items: ["PG&E service upgrade exhibits (200A to 400A+)", "Conduit routing and termination cabinet placement", "Greenbook clearances and PG&E revisions", "Sewer lateral, water, and storm connections"],
     recent: ["400A upgrade, San Francisco", "Panel upgrade, San Francisco", "New home, Vallejo"],
   },
   {
