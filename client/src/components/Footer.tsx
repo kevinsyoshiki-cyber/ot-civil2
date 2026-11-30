@@ -31,7 +31,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-relaxed" style={{ color: MUTED, fontFamily: "'DM Sans', sans-serif" }}>
-              Bay Area civil engineering for ADUs and residential projects. Permit-ready plans with fast turnaround.
+              Bay Area civil engineering led by a licensed Professional Engineer. Grading and drainage, PG&E service upgrades, SB9 lot splits, stormwater compliance, and ADUs.
             </p>
           </div>
 
