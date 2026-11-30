@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E9BBA8" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-4">How It Works</p>
           <h2
@@ -225,7 +225,7 @@ export default function Home() {
           </h2>
           <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((st) => (
-              <li key={st.num} className="pt-6" style={{ borderTop: `2px solid ${TERRA}` }}>
+              <li key={st.num} className="pt-6" style={{ borderTop: "2px solid #E9BBA8" }}>
                 <p className="text-3xl font-semibold mb-3" style={{ fontFamily: "'Playfair Display', serif", color: TERRA }}>{st.num}</p>
                 <h3 className="text-lg font-semibold mb-2" style={{ fontFamily: "'DM Sans', sans-serif", color: CHARCOAL }}>{st.title}</h3>
                 <p className="text-sm leading-relaxed" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>{st.desc}</p>
@@ -236,7 +236,7 @@ export default function Home() {
       </section>
 
       {/* ── WHY US — image right, text left ── */}
-      <section className="py-20 lg:py-28" style={{ backgroundColor: "#FFFFFF" }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F5E6DF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Text */}
@@ -275,7 +275,7 @@ export default function Home() {
 
       {/* ── REVIEWS (hidden until real reviews are filled in) ── */}
       {realReviews.length > 0 && (
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "#F5E6DF" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
             <div>
