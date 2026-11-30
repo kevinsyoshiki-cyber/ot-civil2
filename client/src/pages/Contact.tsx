@@ -25,7 +25,7 @@ const projectTypes = [
 const timelines = ["ASAP / rush", "Within 2 weeks", "Within 1 month", "Just planning"];
 
 const trustPoints = [
-  { icon: Clock, text: "Quick response within 1 business day" },
+  { icon: Clock, text: "Quick response within 2 business days" },
   { icon: MessageSquare, text: "Free initial project consultation" },
   { icon: Tag, text: "Clear quote with no hidden fees" },
 ];
@@ -112,7 +112,7 @@ const handleSubmit = async (e: React.FormEvent) => {
             Contact Us
           </h1>
           <p className="text-base leading-relaxed max-w-md mx-auto" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-            Tell us about your project and we'll get back to you within 1 business day.
+            Tell us about your project and we'll get back to you within 2 business days.
           </p>
         </div>
       </section>

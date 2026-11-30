@@ -32,7 +32,7 @@ const routes = {
   },
   "/contact": {
     title: "Request a Quote | OT Civil Engineering",
-    description: "Tell us about your project and get a response within 1 business day. Grading, drainage, utility, and stormwater plans anywhere in the Bay Area.",
+    description: "Tell us about your project and get a response within 2 business days. Grading, drainage, utility, and stormwater plans anywhere in the Bay Area.",
   },
 };
 
