@@ -77,21 +77,22 @@ export default function Home() {
           />
           <div
             className="absolute inset-0"
-            style={{ background: "linear-gradient(to right, oklch(0.08 0.01 50 / 0.72) 0%, oklch(0.08 0.01 50 / 0.35) 55%, oklch(0.08 0.01 50 / 0.1) 100%)" }}
+            style={{ background: "linear-gradient(to right, oklch(0.1 0.01 50 / 0.85) 0%, oklch(0.1 0.01 50 / 0.7) 40%, oklch(0.1 0.01 50 / 0.25) 75%, oklch(0.1 0.01 50 / 0.1) 100%)" }}
           />
+          <div className="absolute inset-0 md:hidden" style={{ background: "oklch(0.1 0.01 50 / 0.35)" }} />
         </div>
 
         {/* Text content */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-10 flex flex-col justify-center" style={{ minHeight: "92vh" }}>
           <div className="max-w-xl">
-            <p className="eyebrow mb-6" style={{ color: "oklch(0.78 0.1 40)" }}>Licensed PE · QSD/QSP Certified</p>
+            <p className="eyebrow mb-6" style={{ color: "#F2B9A0", textShadow: "0 1px 8px rgba(0,0,0,0.5)" }}>Licensed PE · QSD/QSP Certified</p>
             <h1
               className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-white leading-tight mb-6"
-              style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em" }}
+              style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em", textShadow: "0 2px 16px rgba(0,0,0,0.35)" }}
             >
               Permit-Ready Civil Plans for Bay Area Homes
             </h1>
-            <p className="text-lg text-white/75 mb-10 leading-relaxed" style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 300 }}>
+            <p className="text-lg text-white/95 mb-10 leading-relaxed" style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 400, textShadow: "0 1px 8px rgba(0,0,0,0.5)" }}>
               Grading, drainage, utilities, PG&E upgrades, and stormwater plans. Fast turnaround, anywhere in the Bay Area.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -104,7 +105,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/services"
-                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-medium rounded-sm border border-white/50 text-white transition-colors hover:border-white hover:bg-white/10"
+                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-medium rounded-sm border border-white text-white bg-white/10 backdrop-blur-sm transition-colors hover:bg-white/20"
                 style={{ fontFamily: "'DM Sans', sans-serif" }}
               >
                 Our Services
