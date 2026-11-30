@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       {/* ── INTRO SPLIT — image left, text right ── */}
-      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F9F4F0" }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Image */}
@@ -163,7 +163,7 @@ export default function Home() {
       </section>
 
       {/* ── SERVICES — numbered grid ── */}
-      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F2E5DC" }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F5E6DF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between mb-14 gap-4">
             <div>
@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E9EEE7" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E9BBA8" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-4">How It Works</p>
           <h2
@@ -236,7 +236,7 @@ export default function Home() {
       </section>
 
       {/* ── WHY US — image right, text left ── */}
-      <section className="py-20 lg:py-28" style={{ backgroundColor: "#F3EBDD" }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Text */}
@@ -275,7 +275,7 @@ export default function Home() {
 
       {/* ── REVIEWS (hidden until real reviews are filled in) ── */}
       {realReviews.length > 0 && (
-      <section className="py-20 lg:py-24" style={{ backgroundColor: "#E7EEF0" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "#F5E6DF" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
             <div>
@@ -317,26 +317,26 @@ export default function Home() {
       {/* ── CTA STRIP ── */}
       <section
         className="py-20 lg:py-24"
-        style={{ backgroundColor: "oklch(0.33 0.025 45)" }}
+        style={{ backgroundColor: "#873D25" }}
       >
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
             <div>
-              <p className="eyebrow mb-3" style={{ color: "oklch(0.78 0.1 40)" }}>Get Started</p>
+              <p className="eyebrow eyebrow-light mb-3" style={{ color: "#F5E6DF" }}>Get Started</p>
               <h2
                 className="text-3xl lg:text-4xl font-semibold text-white leading-snug"
                 style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em" }}
               >
                 Have a project in mind?
               </h2>
-              <p className="mt-3 text-base" style={{ color: "oklch(0.82 0.015 60)", fontFamily: "'DM Sans', sans-serif" }}>
+              <p className="mt-3 text-base" style={{ color: "#E9BBA8", fontFamily: "'DM Sans', sans-serif" }}>
                 Reach out to discuss your project and get a quote.
               </p>
             </div>
             <Link
               href="/contact#form"
               className="inline-flex items-center gap-2 px-8 py-4 text-sm font-medium rounded-sm transition-opacity hover:opacity-85 whitespace-nowrap self-start lg:self-auto"
-              style={{ backgroundColor: TERRA, color: "white", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ backgroundColor: "white", color: "#873D25", fontFamily: "'DM Sans', sans-serif" }}
             >
               Contact Us <ArrowRight size={15} />
             </Link>

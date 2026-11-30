@@ -11,7 +11,7 @@ const MUTED = "oklch(0.5 0.01 50)";
 
 export default function Footer() {
   return (
-    <footer style={{ backgroundColor: "#EBECE4", borderTop: "1px solid oklch(0.9 0.005 60)" }}>
+    <footer style={{ backgroundColor: "#F5E6DF", borderTop: "1px solid oklch(0.9 0.005 60)" }}>
       <div className="max-w-6xl mx-auto px-6 lg:px-10 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
           {/* Brand */}
