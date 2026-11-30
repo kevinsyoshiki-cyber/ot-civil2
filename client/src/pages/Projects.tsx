@@ -16,14 +16,14 @@ const projects = [
     title: "Hillside Home Drainage",
     city: "Burlingame",
     tags: ["Grading & Drainage", "Stormwater", "Plan Check Corrections"],
-    problem: "A new hillside home was stuck in plan check with the city.",
+    problem: "A new hillside home was stuck in plan check with the city. The owner needed a drainage engineer of record to resolve the comments and get the permit issued.",
     work: [
       "Took over as drainage engineer of record",
       "C.3.i stormwater compliance and pervious paver design",
       "Peak flow and volume control calculations",
       "Answered all plan check comments",
     ],
-    result: "Approved. Construction nearing completion with no drainage issues.",
+    result: "Approved on the first resubmittal. Construction nearing completion with no drainage issues.",
   },
   {
     id: "los-altos",
