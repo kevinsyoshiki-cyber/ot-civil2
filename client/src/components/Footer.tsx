@@ -7,7 +7,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 const TERRA = "oklch(0.55 0.13 40)";
 const CHARCOAL = "oklch(0.18 0.01 50)";
-const MUTED = "oklch(0.5 0.01 50)";
+const MUTED = "oklch(0.45 0.01 50)";
 
 export default function Footer() {
   return (

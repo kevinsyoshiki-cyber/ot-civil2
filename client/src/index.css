@@ -109,7 +109,7 @@
   /* Terracotta rule under eyebrow labels */
   .eyebrow {
     font-family: 'DM Sans', sans-serif;
-    font-size: 0.7rem;
+    font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -139,4 +139,9 @@
     transform: translateY(-4px);
     box-shadow: 0 12px 32px oklch(0 0 0 / 0.08);
   }
+}
+
+/* Readability: bump the smallest text size from 12px to 13px site-wide */
+@layer utilities {
+  .text-xs { font-size: 0.8125rem; line-height: 1.25rem; }
 }

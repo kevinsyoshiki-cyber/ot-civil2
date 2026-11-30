@@ -8,7 +8,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 const TERRA = "oklch(0.55 0.13 40)";
 const CHARCOAL = "oklch(0.18 0.01 50)";
 const BODY = "oklch(0.38 0.01 50)";
-const MUTED = "oklch(0.55 0.01 50)";
+const MUTED = "oklch(0.45 0.01 50)";
 
 const projects = [
   {
