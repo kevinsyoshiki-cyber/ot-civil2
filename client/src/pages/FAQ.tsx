@@ -12,7 +12,7 @@ const BODY = "oklch(0.38 0.01 50)";
 export const faqs = [
   {
     q: "Why does my city want a grading and drainage plan?",
-    a: "Most Bay Area cities require one when a project changes how water moves across a lot: a new home, an ADU, an addition, a pool, retaining walls, or significant new paving. The plan shows that runoff is directed away from buildings and neighbors and meets local code. It's usually required before the building permit is issued.",
+    a: "Most Bay Area cities require one when a project changes how water moves across a lot: a new home, an ADU, an addition, retaining walls, or significant new paving. The plan shows that runoff is directed away from buildings and neighbors and meets local code. It's usually required before the building permit is issued.",
   },
   {
     q: "Do I need a survey first?",

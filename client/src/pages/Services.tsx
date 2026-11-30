@@ -18,8 +18,8 @@ const services = [
     num: "01",
     title: "Grading & Drainage",
     desc: "Your city asked for a grading and drainage plan. I prepare a stamped plan that shows how the site is shaped and where the water goes, so it clears plan check.",
-    items: ["Grading plans with spot elevations and cut/fill", "Downspout, area drain, and site drainage routing", "Swales, catch basins, and sump pump systems", "Hillside lots, pools, and basement conversions", "Grading permit packages and inspections"],
-    recent: ["Hillside home, Burlingame", "Pool, Oakland", "JADU, Belmont", "Foundation repair, Mountain View"],
+    items: ["Grading plans with spot elevations and cut/fill", "Downspout, area drain, and site drainage routing", "Swales, catch basins, and sump pump systems", "Hillside lots, retaining walls, and basement conversions", "Grading permit packages and inspections"],
+    recent: ["Hillside home, Burlingame", "JADU, Belmont", "Foundation repair, Mountain View"],
   },
   {
     id: "utility",
@@ -51,7 +51,7 @@ const services = [
     title: "ADU & JADU Civil",
     desc: "Civil plans for detached ADUs, garage conversions, and JADUs: grading, drainage, utilities, and stormwater in one permit-ready set.",
     items: ["Site grading and drainage for the new unit", "Sewer, water, and storm connections", "Erosion control and stormwater compliance", "Coordination with your architect and the city"],
-    recent: ["Basement JADU (rush), Belmont"],
+    recent: ["ADU, San Jose", "Basement JADU (rush), Belmont"],
   },
   {
     id: "new-homes",
@@ -59,7 +59,7 @@ const services = [
     title: "New Homes & Additions",
     desc: "A complete civil plan set for a new single-family home or major addition, from grading through utilities.",
     items: ["Grading, drainage, and utility plans", "Erosion control and stormwater control plan", "City standard details and notes", "Infill and hillside lots"],
-    recent: ["New home, Vallejo", "Infill home, Fremont", "Event venue, Los Banos"],
+    recent: ["New home, Sunnyvale", "New home, Vallejo", "Infill home, Fremont", "Event venue, Los Banos"],
   },
   {
     id: "plan-check",
