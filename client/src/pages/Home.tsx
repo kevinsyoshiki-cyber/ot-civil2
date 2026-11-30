@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-20 lg:py-24" style={{ borderTop: "1px solid oklch(0.92 0.005 60)" }}>
+      <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.955 0.025 50)" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-4">How It Works</p>
           <h2
@@ -317,26 +317,26 @@ export default function Home() {
       {/* ── CTA STRIP ── */}
       <section
         className="py-20 lg:py-24"
-        style={{ backgroundColor: CHARCOAL }}
+        style={{ backgroundColor: TERRA }}
       >
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
             <div>
-              <p className="eyebrow mb-3" style={{ color: "oklch(0.78 0.1 40)" }}>Get Started</p>
+              <p className="eyebrow eyebrow-light mb-3" style={{ color: "oklch(0.97 0.02 60)" }}>Get Started</p>
               <h2
                 className="text-3xl lg:text-4xl font-semibold text-white leading-snug"
                 style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em" }}
               >
                 Have a project in mind?
               </h2>
-              <p className="mt-3 text-base" style={{ color: "oklch(0.72 0.01 50)", fontFamily: "'DM Sans', sans-serif" }}>
+              <p className="mt-3 text-base" style={{ color: "oklch(0.95 0.02 60)", fontFamily: "'DM Sans', sans-serif" }}>
                 Reach out to discuss your project and get a quote.
               </p>
             </div>
             <Link
               href="/contact#form"
               className="inline-flex items-center gap-2 px-8 py-4 text-sm font-medium rounded-sm transition-opacity hover:opacity-85 whitespace-nowrap self-start lg:self-auto"
-              style={{ backgroundColor: TERRA, color: "white", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ backgroundColor: "white", color: TERRA, fontFamily: "'DM Sans', sans-serif" }}
             >
               Contact Us <ArrowRight size={15} />
             </Link>

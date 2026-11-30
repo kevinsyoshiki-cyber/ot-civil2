@@ -127,6 +127,10 @@
     flex-shrink: 0;
   }
 
+  .eyebrow-light::before {
+    background-color: oklch(0.97 0.02 60);
+  }
+
   /* Service card hover lift */
   .service-card {
     transition: transform 200ms ease, box-shadow 200ms ease;
