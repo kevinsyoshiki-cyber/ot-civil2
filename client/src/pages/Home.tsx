@@ -61,21 +61,6 @@ const steps = [
   { num: "04", title: "Through approval", desc: "We answer city and PG&E comments until your plans are approved." },
 ];
 
-const audiences = [
-  {
-    title: "Homeowners",
-    desc: "The city or PG&E asked for civil plans. We handle ADUs, additions, new homes, panel upgrades, and drainage problems.",
-    cta: "Get a quote",
-    href: "/contact#form",
-  },
-  {
-    title: "Architects & Contractors",
-    desc: "Civil sheets for your permit set: grading, drainage, utilities, stormwater, and plan check responses.",
-    cta: "See our services",
-    href: "/services",
-  },
-];
-
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
@@ -126,31 +111,6 @@ export default function Home() {
               </Link>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ── WHO WE HELP ── */}
-      <section className="py-14 lg:py-16" style={{ borderBottom: "1px solid oklch(0.92 0.005 60)" }}>
-        <div className="max-w-6xl mx-auto px-6 lg:px-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-          {audiences.map((a) => (
-            <Link
-              key={a.title}
-              href={a.href}
-              className="group block p-8 rounded-sm transition-colors"
-              style={{ border: "1px solid oklch(0.9 0.005 60)" }}
-            >
-              <p className="eyebrow mb-3">For</p>
-              <h3 className="text-2xl font-semibold mb-3" style={{ fontFamily: "'Playfair Display', serif", color: CHARCOAL }}>
-                {a.title}
-              </h3>
-              <p className="text-base leading-relaxed mb-5" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>
-                {a.desc}
-              </p>
-              <span className="inline-flex items-center gap-1.5 text-sm font-medium group-hover:opacity-70" style={{ color: TERRA, fontFamily: "'DM Sans', sans-serif" }}>
-                {a.cta} <ArrowRight size={14} />
-              </span>
-            </Link>
-          ))}
         </div>
       </section>
 
@@ -254,21 +214,21 @@ export default function Home() {
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-20 lg:py-24" style={{ backgroundColor: CHARCOAL }}>
+      <section className="py-20 lg:py-24" style={{ borderTop: "1px solid oklch(0.92 0.005 60)" }}>
         <div className="max-w-6xl mx-auto px-6 lg:px-10">
-          <p className="eyebrow mb-4" style={{ color: "oklch(0.78 0.1 40)" }}>How It Works</p>
+          <p className="eyebrow mb-4">How It Works</p>
           <h2
-            className="text-3xl lg:text-4xl font-semibold mb-12 text-white leading-snug"
-            style={{ fontFamily: "'Playfair Display', serif", letterSpacing: "-0.02em" }}
+            className="text-3xl lg:text-4xl font-semibold mb-12 leading-snug"
+            style={{ fontFamily: "'Playfair Display', serif", color: CHARCOAL, letterSpacing: "-0.02em" }}
           >
             From comment letter to approved plans
           </h2>
           <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((st) => (
-              <li key={st.num} className="pt-6" style={{ borderTop: "2px solid oklch(0.55 0.13 40)" }}>
-                <p className="text-3xl font-semibold mb-3" style={{ fontFamily: "'Playfair Display', serif", color: "oklch(0.78 0.1 40)" }}>{st.num}</p>
-                <h3 className="text-lg font-semibold mb-2 text-white" style={{ fontFamily: "'DM Sans', sans-serif" }}>{st.title}</h3>
-                <p className="text-sm leading-relaxed" style={{ color: "oklch(0.8 0.01 60)", fontFamily: "'DM Sans', sans-serif" }}>{st.desc}</p>
+              <li key={st.num} className="pt-6" style={{ borderTop: `2px solid ${TERRA}` }}>
+                <p className="text-3xl font-semibold mb-3" style={{ fontFamily: "'Playfair Display', serif", color: TERRA }}>{st.num}</p>
+                <h3 className="text-lg font-semibold mb-2" style={{ fontFamily: "'DM Sans', sans-serif", color: CHARCOAL }}>{st.title}</h3>
+                <p className="text-sm leading-relaxed" style={{ color: BODY, fontFamily: "'DM Sans', sans-serif" }}>{st.desc}</p>
               </li>
             ))}
           </ol>
