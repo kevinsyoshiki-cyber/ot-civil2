@@ -64,7 +64,7 @@ const steps = [
 const audiences = [
   {
     title: "Homeowners",
-    desc: "The city or PG&E asked for civil plans. We handle ADUs, additions, pools, panel upgrades, and drainage problems.",
+    desc: "The city or PG&E asked for civil plans. We handle ADUs, additions, new homes, panel upgrades, and drainage problems.",
     cta: "Get a quote",
     href: "/contact#form",
   },
