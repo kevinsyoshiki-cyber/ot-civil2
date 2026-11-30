@@ -18,7 +18,7 @@ const projects = [
     tags: ["Grading & Drainage", "Stormwater", "Plan Check Corrections"],
     problem: "A new hillside home was stuck in plan check with the city. The owner needed a drainage engineer of record to resolve the comments and get the permit issued.",
     work: [
-      "Took over as drainage engineer of record",
+      "Revised the drainage design",
       "C.3.i stormwater compliance and pervious paver design",
       "Peak flow and volume control calculations",
       "Answered all plan check comments",
@@ -33,7 +33,7 @@ const projects = [
     problem: "The city required grading and drainage plans before the parcel map could be recorded.",
     work: [
       "Grading and drainage plan for both parcels",
-      "Sump and pump to the parcel's own frontage",
+      "Sump and pump to drain the low rear yard to its own frontage",
       "Separate utilities for each parcel",
       "Drainage calculations and C.3.i stormwater measures",
     ],
@@ -46,9 +46,9 @@ const projects = [
     tags: ["Feasibility & Drainage Problems", "Stormwater"],
     problem: "Stormwater was ponding in a side yard against the neighbor's fence, with no way to drain to the street by gravity.",
     work: [
-      "Approach reviewed with city staff before design",
       "Site assessment and drainage options compared",
-      "Recommended a sump pump and force main to the street, with city approval",
+      "Recommended a sump pump and force main to the street",
+      "Approach reviewed with city staff before design",
       "Pump and pipe sizing calculations",
     ],
     result: "Permits obtained. Drainage system installation in progress.",
